@@ -1,0 +1,6 @@
+{
+  "name": "Vektor — Pro Trading Terminal & Flutter Architecture",
+  "description": "High-performance trading terminal combining TradingView-grade technical charting with Groww/Upstox-style fast execution, option chain, live watchlists, MPIN lock, and complete Flutter Clean Architecture source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
